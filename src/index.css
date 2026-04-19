@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-base: #F9F8F5;
+  --color-ink: #1A1A1A;
+  --color-accent: #7D8471;
+  --color-muted: #E5E2D9;
+  
+  --font-sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-serif: "Georgia", serif;
+  --font-display: "Georgia", serif;
+}
+
+:root {
+  background-color: var(--color-bg-base);
+  color: var(--color-ink);
+}
+
+body {
+  /* Clean Minimalism aesthetic */
+  @apply bg-bg-base text-ink antialiased selection:bg-accent/30 selection:text-ink;
+}
